@@ -13,6 +13,6 @@ provider "aws" {
 }
 
 module "docker_instance" {
-    source = "https://github.com/BabakTanriverdi/docker-instance/aws"
+    source = "BabakTanriverdi/docker-instance/aws"
     key_name = "mykey"
 }
