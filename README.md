@@ -16,3 +16,4 @@ module "docker_instance" {
     source = "BabakTanriverdi/docker-instance/aws"
     key_name = "mykey"
 }
+```
